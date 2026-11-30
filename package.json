@@ -31,12 +31,12 @@
     "brand:readme": "kamod-brand-readme --product DnD --output .github/assets"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@kamod-ch/brand": "^0.4.0",
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "oxfmt": "^0.78.0",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "typescript": "^7.0.2"
   },
   "packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
